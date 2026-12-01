@@ -28,6 +28,3 @@ This repository is a beginner-friendly record of 15 days of learning Python prog
 2. Read the short explanation.
 3. Run the example code using Python 3.
 4. Try changing the values and completing the practice task.
-
-## Note
-This is a learning journal and a collection of beginner practice examples. The examples are intentionally simple so that each concept is easy to understand.
