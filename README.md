@@ -22,9 +22,3 @@ This repository is a beginner-friendly record of 15 days of learning Python prog
 | 13 | Dictionaries |
 | 14 | Functions |
 | 15 | Mini project: simple student information program |
-
-## How to use this repository
-1. Open a daily Python file.
-2. Read the short explanation.
-3. Run the example code using Python 3.
-4. Try changing the values and completing the practice task.
